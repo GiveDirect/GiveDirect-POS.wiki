@@ -24,7 +24,8 @@ GiveDirect POS makes no representations about the accuracy or completeness of hi
 
 ### Our privacy policy
 
-Our Privacy Policy is located at https://GiveDirect-POS-Privacy-Policy. Our Privacy Policy describes how we collect, use, and share your personal information. By accepting these Terms you also agree to our Privacy Policy.
+Our Privacy Policy is located at 
+https://github.com/GiveDirect/GiveDirect-POS/wiki/GiveDirect-POS-privacy-policy. Our Privacy Policy describes how we collect, use, and share your personal information. By accepting these Terms you also agree to our Privacy Policy.
 
 
 ### Our service
