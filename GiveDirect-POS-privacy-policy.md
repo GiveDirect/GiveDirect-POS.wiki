@@ -51,6 +51,7 @@ The Service requires the INTERNET permission in order to pull data and post tran
 
 The Service requires the CAMERA permission in order to scan QR codes pertaining to Stellar account seeds and addresses, in regards to building transactions or creating/importing Stellar accounts into the Service.
 
+The Service requires the NFC permission in order to read and write NFC tags pertaining to Stellar account seeds and addresses, and facilitating transactions for the corresponding Stellar accounts.
 
 ### Changes to this Privacy Policy
 
